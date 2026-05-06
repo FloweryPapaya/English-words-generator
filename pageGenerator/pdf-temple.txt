@@ -19,37 +19,7 @@
     <th>Word</th>
     <th>Definition</th>
   </tr>
-   <tr>
-                                <th>schav</th>
-                                <th>In match play, leading the match by the same number of holes as remain to be played.</th>
-                            </tr> <tr>
-                                <th>bee</th>
-                                <th>A flying insect, of the clade Anthophila within the hymenopteran superfamily Apoidea, known for its organised societies (though only a minority have them), for collecting pollen and (in some species) producing wax and honey.</th>
-                            </tr> <tr>
-                                <th>quais</th>
-                                <th>Of, relating to, or (supposedly) characteristic of a ponce.</th>
-                            </tr> <tr>
-                                <th>rizas</th>
-                                <th>Singular second person possessive pronoun; yours</th>
-                            </tr> <tr>
-                                <th>clunk</th>
-                                <th>A dull, metallic sound, especially one made by two bodies coming into contact.</th>
-                            </tr> <tr>
-                                <th>rindy</th>
-                                <th>A bottom-feeding freshwater fish in the superfamily or suborder Cobitoidea.</th>
-                            </tr> <tr>
-                                <th>pakul</th>
-                                <th>To move swiftly.</th>
-                            </tr> <tr>
-                                <th>recut</th>
-                                <th>To cut again</th>
-                            </tr> <tr>
-                                <th>redon</th>
-                                <th>A groom, or servant with responsibility for the horses.</th>
-                            </tr> <tr>
-                                <th>desse</th>
-                                <th>A covering for the head, worn on solemn occasions by church dignitaries, which has been made in many forms, mostly recently a tall cap with two points or peaks.</th>
-                            </tr>
+  {table_content}
 </table>
 <img src="images/node-3.png" class="node-3" alt="british-avatar-with-various-expression-free-vector-removebg-preview-1" />
 </div>
