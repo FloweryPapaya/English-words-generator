@@ -1,0 +1,114 @@
+:root {
+  --font-family-open-sans: 'Open Sans', sans-serif;
+  --text-rgb-45-56-92: rgba(45, 56, 92, 1);
+}
+
+.text-rgb-45-56-92 {
+  color: var(--text-rgb-45-56-92);
+}
+
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: 'Open Sans', sans-serif;
+	line-height: 1.5;
+  color: aliceblue;
+  font-size: 14px;
+
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Prototype Links */
+a.prototype-link {
+  text-decoration: none;
+  color: inherit;
+  display: contents;
+}
+
+.text-2 {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  text-align: center;
+  font-family: var(--font-family-open-sans);
+  font-weight: normal;
+  font-size: 24px;
+  text-decoration: none;
+  text-transform: none;
+  color: var(--text-rgb-45-56-92);
+  font-family: var(--font-family-open-sans);
+  font-weight: 700;
+  font-size: 24px;
+  text-decoration: none;
+  text-transform: none;
+  color: var(--text-rgb-45-56-92);
+}
+
+.node-3 {
+  width: 100%;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center; 
+}
+
+.pdf_layout-1 {
+@media (max-width: 1440px) {
+  .pdf_layout-1 {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pdf_layout-1 {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  background-color: rgba(235, 250, 251, 1);
+  width: 210mm;
+  height: 297mm;
+  margin: 0;
+  padding: 20mm;
+  page-break-after: always; /* Automatically breaks after each page */
+  box-shadow: none;
+  overflow: visible; /* Ensures content flows properly when printing */
+}
+
+table, th, td {
+  border: 1px solid rgb(224, 223, 227);
+}
+
+table {
+  border-collapse: collapse;
+  width: 90%;
+  margin: 10px auto;
+  background-color: rgb(26, 22, 53);
+}
+
+th, td {
+  padding: 10px;
+}
+
+@page {
+  size: A4;
+}
