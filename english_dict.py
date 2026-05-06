@@ -18,26 +18,42 @@ def create_definition(word):
 
     return definition, status_code
 
-def shuffle_random_set(diff=2, number = 10):
+def shuffle_random_set(language='en', words = 10):
 #create list of random english words
-    payload = { 'number' : number, 'diff' : diff}
-    endpoint = r'https://random-word-api.herokuapp.com/word'
+    payload = { 'language' : language, 'words' : words}
+    endpoint = r'https://random-words-api.kushcreates.com/api'
     response = requests.get(endpoint, params=payload)
 
-    return response.json()
+    response_list = response.json() #download set of words
+    word_set = []
+    for pos in response_list:
+        word_set.append(pos['word'])
+    return word_set
 
 
+open('generated_table.txt', 'w').close() #cleaning the file after last usage
 words = shuffle_random_set()
 for word in words:
     try:
         definition, status_code = create_definition(word)
         if status_code == 200:
+            with open("generated_table.txt", 'a') as f:
+                f.write(f''' <tr>
+                                <th>{word}</th>
+                                <th>{definition}</th>
+                            </tr>''')
+
             print(f'{word} - {definition}')
         else:
             while status_code == 404: 
-                new_word = shuffle_random_set(number=1)
+                new_word = shuffle_random_set(words=1)
                 definition, status_code1 = create_definition(new_word[0])
                 if status_code1 == 200:
+                    with open("generated_table.txt", 'a') as f:
+                        f.write(f''' <tr>
+                                <th>{word}</th>
+                                <th>{definition}</th>
+                            </tr>''')
                     print(f'{word} - {definition}')
                     status_code = status_code1
                 else:
